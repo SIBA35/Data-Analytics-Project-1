@@ -1,4 +1,4 @@
-# 1. IMPORT REQUIRED LIBRARIES
+# 1. Import Required Python Libraries
 import os
 import warnings
 import pandas as pd
