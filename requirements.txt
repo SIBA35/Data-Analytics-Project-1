@@ -4,3 +4,7 @@ numpy
 matplotlib
 plotly
 openpyxl
+dowhy
+networkx
+seaborn
+pysyncon
