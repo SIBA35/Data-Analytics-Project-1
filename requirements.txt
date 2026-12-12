@@ -4,7 +4,9 @@ numpy
 matplotlib
 plotly
 openpyxl
-dowhy
-networkx
+scikit-learn
+doubleml
 seaborn
 pysyncon
+dowhy
+networkx
